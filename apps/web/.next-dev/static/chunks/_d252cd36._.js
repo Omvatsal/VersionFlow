@@ -48,7 +48,7 @@ class ApiClient {
         return this.refreshPromise;
     }
     async request(path, options) {
-        let allowRefresh = arguments.length > 2 && arguments[2] !== void 0 ? arguments[2] : true;
+        let allowRefresh = arguments.length > 2 && arguments[2] !== void 0 ? arguments[2] : true, omitStoredAccessToken = arguments.length > 3 && arguments[3] !== void 0 ? arguments[3] : false;
         const url = "".concat(this.baseUrl).concat(path.startsWith('/') ? path : "/".concat(path));
         try {
             const response = await fetch(url, {
@@ -56,7 +56,7 @@ class ApiClient {
                 headers: {
                     'Content-Type': 'application/json',
                     Accept: 'application/json',
-                    ..."object" !== 'undefined' && window.localStorage.getItem('versionflow_access_token') ? {
+                    ...!omitStoredAccessToken && "object" !== 'undefined' && window.localStorage.getItem('versionflow_access_token') ? {
                         Authorization: "Bearer ".concat(window.localStorage.getItem('versionflow_access_token'))
                     } : {},
                     ...options === null || options === void 0 ? void 0 : options.headers
@@ -171,7 +171,7 @@ class ApiClient {
                     method: 'DELETE'
                 }),
             githubRepositories: (id)=>this.request("/integrations/github/repositories/".concat(id)),
-            githubInstallUrl: (projectId)=>this.request("/integrations/github/install-url?projectId=".concat(encodeURIComponent(projectId))),
+            githubInstallUrl: (projectId)=>this.request("/integrations/github/install-url?projectId=".concat(encodeURIComponent(projectId)), undefined, true, true),
             connectGithubRepository: (projectId, repositoryId, installationId)=>this.request("/integrations/github/repositories/".concat(projectId, "/").concat(repositoryId, "/").concat(installationId), {
                     method: 'POST'
                 }),

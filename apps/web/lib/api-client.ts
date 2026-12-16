@@ -70,7 +70,7 @@ export class ApiClient {
     return this.refreshPromise;
   }
 
-  private async request<T>(path: string, options?: RequestInit, allowRefresh = true): Promise<ApiResponse<T>> {
+  private async request<T>(path: string, options?: RequestInit, allowRefresh = true, omitStoredAccessToken = false): Promise<ApiResponse<T>> {
     const url = `${this.baseUrl}${path.startsWith('/') ? path : `/${path}`}`;
     try {
       const response = await fetch(url, {
@@ -78,7 +78,7 @@ export class ApiClient {
         headers: {
           'Content-Type': 'application/json',
           Accept: 'application/json',
-          ...(typeof window !== 'undefined' && window.localStorage.getItem('versionflow_access_token')
+          ...(!omitStoredAccessToken && typeof window !== 'undefined' && window.localStorage.getItem('versionflow_access_token')
             ? { Authorization: `Bearer ${window.localStorage.getItem('versionflow_access_token')}` }
             : {}),
           ...options?.headers,
@@ -155,7 +155,7 @@ export class ApiClient {
     updateMember: (id: string, userId: string, role: ProjectMember['collaborator']['role']) => this.request<ProjectMember['collaborator']>(`/projects/${id}/members/${userId}`, { method: 'PATCH', body: JSON.stringify({ role }) }),
     removeMember: (id: string, userId: string) => this.request<{ deleted: boolean }>(`/projects/${id}/members/${userId}`, { method: 'DELETE' }),
     githubRepositories: (id: string) => this.request<{ repositories: GithubIntegrationRepository[]; errors?: string[] }>(`/integrations/github/repositories/${id}`),
-    githubInstallUrl: (projectId: string) => this.request<{ url: string }>(`/integrations/github/install-url?projectId=${encodeURIComponent(projectId)}`),
+    githubInstallUrl: (projectId: string) => this.request<{ url: string }>(`/integrations/github/install-url?projectId=${encodeURIComponent(projectId)}`, undefined, true, true),
     connectGithubRepository: (projectId: string, repositoryId: string, installationId: string) => this.request(`/integrations/github/repositories/${projectId}/${repositoryId}/${installationId}`, { method: 'POST' }),
     scanGithubCode: (projectId: string) => this.request<{ jobId: string; status: 'queued' | 'running' | 'completed' | 'failed' | 'not_found'; result?: GithubCodeScanResult & { registeredDependencies?: number }; error?: string }>(`/integrations/github/repositories/${projectId}/scan-code`, { method: 'POST' }),
     latestGithubCodeScan: (projectId: string) => this.request<GithubCodeScanResult>(`/integrations/github/repositories/${projectId}/scan-code/latest`),

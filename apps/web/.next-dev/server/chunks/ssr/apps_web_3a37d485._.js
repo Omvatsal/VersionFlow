@@ -49,7 +49,7 @@ class ApiClient {
         })();
         return this.refreshPromise;
     }
-    async request(path, options, allowRefresh = true) {
+    async request(path, options, allowRefresh = true, omitStoredAccessToken = false) {
         const url = `${this.baseUrl}${path.startsWith('/') ? path : `/${path}`}`;
         try {
             const response = await fetch(url, {
@@ -57,7 +57,7 @@ class ApiClient {
                 headers: {
                     'Content-Type': 'application/json',
                     Accept: 'application/json',
-                    ..."undefined" !== 'undefined' && window.localStorage.getItem('versionflow_access_token') ? "TURBOPACK unreachable" : {},
+                    ...!omitStoredAccessToken && "undefined" !== 'undefined' && window.localStorage.getItem('versionflow_access_token') ? "TURBOPACK unreachable" : {},
                     ...options?.headers
                 },
                 ...options
@@ -164,7 +164,7 @@ class ApiClient {
                 method: 'DELETE'
             }),
         githubRepositories: (id)=>this.request(`/integrations/github/repositories/${id}`),
-        githubInstallUrl: (projectId)=>this.request(`/integrations/github/install-url?projectId=${encodeURIComponent(projectId)}`),
+        githubInstallUrl: (projectId)=>this.request(`/integrations/github/install-url?projectId=${encodeURIComponent(projectId)}`, undefined, true, true),
         connectGithubRepository: (projectId, repositoryId, installationId)=>this.request(`/integrations/github/repositories/${projectId}/${repositoryId}/${installationId}`, {
                 method: 'POST'
             }),
