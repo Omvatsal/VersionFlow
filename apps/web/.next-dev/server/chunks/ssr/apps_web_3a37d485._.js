@@ -21,10 +21,35 @@ class ApiClientError extends Error {
 }
 class ApiClient {
     baseUrl;
+    refreshPromise = null;
     constructor(baseUrl){
         this.baseUrl = baseUrl || typeof process !== 'undefined' && ("TURBOPACK compile-time value", "http://localhost:4000/api/v1") || 'http://localhost:4000/api/v1';
     }
-    async request(path, options) {
+    async refreshSession() {
+        if (this.refreshPromise) return this.refreshPromise;
+        this.refreshPromise = (async ()=>{
+            const refreshToken = ("TURBOPACK compile-time falsy", 0) ? "TURBOPACK unreachable" : null;
+            try {
+                const response = await fetch(`${this.baseUrl}/auth/refresh`, {
+                    method: 'POST',
+                    credentials: 'include',
+                    headers: ("TURBOPACK compile-time falsy", 0) ? "TURBOPACK unreachable" : undefined
+                });
+                if (!response.ok) return false;
+                const body = await response.json();
+                const tokens = 'data' in body && body.data ? body.data : body;
+                if ("TURBOPACK compile-time truthy", 1) return false;
+                //TURBOPACK unreachable
+                ;
+            } catch  {
+                return false;
+            } finally{
+                this.refreshPromise = null;
+            }
+        })();
+        return this.refreshPromise;
+    }
+    async request(path, options, allowRefresh = true) {
         const url = `${this.baseUrl}${path.startsWith('/') ? path : `/${path}`}`;
         try {
             const response = await fetch(url, {
@@ -39,6 +64,12 @@ class ApiClient {
             });
             const body = await response.json();
             if (!response.ok) {
+                if (response.status === 401 && allowRefresh && path !== '/auth/refresh' && path !== '/auth/logout') {
+                    const refreshed = await this.refreshSession();
+                    if (refreshed) return this.request(path, options, false);
+                    if ("TURBOPACK compile-time falsy", 0) //TURBOPACK unreachable
+                    ;
+                }
                 const apiError = body;
                 const message = Array.isArray(apiError.message) ? apiError.message.join(', ') : apiError.message || (typeof apiError.error === 'string' ? apiError.error : apiError.error?.message) || `Request failed with status ${response.status}`;
                 return {
@@ -89,8 +120,13 @@ class ApiClient {
                 body: JSON.stringify(input)
             }),
         me: ()=>this.request('/auth/me'),
-        logout: ()=>this.request('/auth/logout', {
-                method: 'POST'
+        logout: (accessToken)=>this.request('/auth/logout', {
+                method: 'POST',
+                ...accessToken ? {
+                    headers: {
+                        Authorization: `Bearer ${accessToken}`
+                    }
+                } : {}
             })
     };
     organizations = {
@@ -130,7 +166,12 @@ class ApiClient {
         githubRepositories: (id)=>this.request(`/integrations/github/repositories/${id}`),
         connectGithubRepository: (projectId, repositoryId, installationId)=>this.request(`/integrations/github/repositories/${projectId}/${repositoryId}/${installationId}`, {
                 method: 'POST'
-            })
+            }),
+        scanGithubCode: (projectId)=>this.request(`/integrations/github/repositories/${projectId}/scan-code`, {
+                method: 'POST'
+            }),
+        latestGithubCodeScan: (projectId)=>this.request(`/integrations/github/repositories/${projectId}/scan-code/latest`),
+        scanGithubCodeStatus: (projectId, jobId)=>this.request(`/integrations/github/repositories/${projectId}/scan-code/${encodeURIComponent(jobId)}`)
     };
     registry = {
         list: (projectId)=>this.request(`/projects/${projectId}/apis`),

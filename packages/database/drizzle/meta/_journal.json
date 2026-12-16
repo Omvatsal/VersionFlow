@@ -64,6 +64,13 @@
       "when": 1794406091546,
       "tag": "0008_rich_strong_guy",
       "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1794407000000,
+      "tag": "0009_github_installation_owner",
+      "breakpoints": true
     }
   ]
 }

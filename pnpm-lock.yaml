@@ -17,6 +17,9 @@ importers:
 
   apps/api:
     dependencies:
+      '@ast-grep/napi':
+        specifier: ^0.51.4
+        version: 0.51.4
       '@nestjs/common':
         specifier: ^11.0.9
         version: 11.2.9(reflect-metadata@0.2.2)(rxjs@7.8.2)
@@ -35,6 +38,9 @@ importers:
       '@versionflow/shared':
         specifier: workspace:*
         version: link:../../packages/shared
+      bullmq:
+        specifier: ^5.40.4
+        version: 5.81.5
       dotenv:
         specifier: ^16.4.7
         version: 16.6.1
@@ -282,6 +288,64 @@ packages:
   '@angular-devkit/schematics@19.2.27':
     resolution: {integrity: sha512-/PZmyAlb2NGWPikRRuiWLdfHQd8Wrx6lX4HqvTcaDhlU43M3T0ud4PH2T3QDp7BzHYY92xtD8iPxX2asg67G1A==}
     engines: {node: ^18.19.1 || ^20.11.1 || >=22.0.0, npm: ^6.11.0 || ^7.5.6 || >=8.0.0, yarn: '>= 1.13.0'}
+
+  '@ast-grep/napi-darwin-arm64@0.51.4':
+    resolution: {integrity: sha512-Zz3z0CLONPsbciTtAsmZaKl6EKQbnOX5f0qoJCwDoXNf0BsdMOKkctukJtmCB3lZZ2eE3ALDo6styqNhwedxhw==}
+    engines: {node: '>= 20.0.0'}
+    cpu: [arm64]
+    os: [darwin]
+
+  '@ast-grep/napi-darwin-x64@0.51.4':
+    resolution: {integrity: sha512-39spQn8Dnx4yJpVb2ttVixB1OJzz7Dq0jUDZOzF1ufSddCZg4Elk7hqtrrneGET/PmF8vI1EKJ2pKQPSJipbDg==}
+    engines: {node: '>= 20.0.0'}
+    cpu: [x64]
+    os: [darwin]
+
+  '@ast-grep/napi-linux-arm64-gnu@0.51.4':
+    resolution: {integrity: sha512-qVZLvtXO6QFfqDW3YL+Ng/a0wEvK4x6MQ5PjX3LS53Rz9FUb0sx4MdkxjY7paZUAtY6igb6uEk8xe5d+2GpM5A==}
+    engines: {node: '>= 20.0.0'}
+    cpu: [arm64]
+    os: [linux]
+
+  '@ast-grep/napi-linux-arm64-musl@0.51.4':
+    resolution: {integrity: sha512-LNsi+XnFDPL+cEtSJs2pSQ6/YWDu9xmf/FgnXIQBhhPSoCGKN4mRd+XHe1gGaO4mWZIToCG6E+o5bVevkhbOOA==}
+    engines: {node: '>= 20.0.0'}
+    cpu: [arm64]
+    os: [linux]
+
+  '@ast-grep/napi-linux-x64-gnu@0.51.4':
+    resolution: {integrity: sha512-pJc1q7ZBZnvY4NWqrxI+1lsVl5B2l8UbYngw+z/wUQT60cgeCOrS3groCykAVCWkrVLTQQcs78wT2VTZaQ3tog==}
+    engines: {node: '>= 20.0.0'}
+    cpu: [x64]
+    os: [linux]
+
+  '@ast-grep/napi-linux-x64-musl@0.51.4':
+    resolution: {integrity: sha512-BMg5UbUOzGD3JNiRbnxaCuZMmRYiIPjH6Rhk9tlQjCGqTKTJ/EXVoHUh1ppmDnjAIdzEsiT19iAmJC7jrVCbVA==}
+    engines: {node: '>= 20.0.0'}
+    cpu: [x64]
+    os: [linux]
+
+  '@ast-grep/napi-win32-arm64-msvc@0.51.4':
+    resolution: {integrity: sha512-/cfxtUe7Kt59J2pLslfuwA2Gn1K8hhbdTysZVcwfKSpnt5ERut7apby8n17w3XiG7iF5o/Jy5uWvNhi1eCFLpA==}
+    engines: {node: '>= 20.0.0'}
+    cpu: [arm64]
+    os: [win32]
+
+  '@ast-grep/napi-win32-ia32-msvc@0.51.4':
+    resolution: {integrity: sha512-rlyjY+ITiFG93RpUSFf0yE2DWHmH4Sivu8nQSYxh8THd6+KAstTWo/Y+OsXxU6iVbuNkKi1ZntNa3s4xgR6uxA==}
+    engines: {node: '>= 20.0.0'}
+    cpu: [ia32]
+    os: [win32]
+
+  '@ast-grep/napi-win32-x64-msvc@0.51.4':
+    resolution: {integrity: sha512-bhefejpJL9NIHNn94qTVNMVk2gDLyMDh6Rc2Ferxh/bdWkx0C6MIzNOrZ1DQotAfPh8U/BmWwnNqWqJYDQvuCQ==}
+    engines: {node: '>= 20.0.0'}
+    cpu: [x64]
+    os: [win32]
+
+  '@ast-grep/napi@0.51.4':
+    resolution: {integrity: sha512-iB9e0z0bQXIwU5yy6yBXNvWzIpY90uOE3pCGW5/gs2ycIWBevofG+dXrIAxqmzVyQ0HJr1zBcaR5/EHmA+25dA==}
+    engines: {node: '>= 20.0.0'}
 
   '@babel/code-frame@7.29.7':
     resolution: {integrity: sha512-Aup7aUOfpbAUg2ROOJN6Iw5f9DMBlzu0mIkm/malLQFN/YQgO48wCj0Kxa3sEHJvPVFg7siR+qRInwXd2qhQKw==}
@@ -3376,6 +3440,45 @@ snapshots:
       rxjs: 7.8.1
     transitivePeerDependencies:
       - chokidar
+
+  '@ast-grep/napi-darwin-arm64@0.51.4':
+    optional: true
+
+  '@ast-grep/napi-darwin-x64@0.51.4':
+    optional: true
+
+  '@ast-grep/napi-linux-arm64-gnu@0.51.4':
+    optional: true
+
+  '@ast-grep/napi-linux-arm64-musl@0.51.4':
+    optional: true
+
+  '@ast-grep/napi-linux-x64-gnu@0.51.4':
+    optional: true
+
+  '@ast-grep/napi-linux-x64-musl@0.51.4':
+    optional: true
+
+  '@ast-grep/napi-win32-arm64-msvc@0.51.4':
+    optional: true
+
+  '@ast-grep/napi-win32-ia32-msvc@0.51.4':
+    optional: true
+
+  '@ast-grep/napi-win32-x64-msvc@0.51.4':
+    optional: true
+
+  '@ast-grep/napi@0.51.4':
+    optionalDependencies:
+      '@ast-grep/napi-darwin-arm64': 0.51.4
+      '@ast-grep/napi-darwin-x64': 0.51.4
+      '@ast-grep/napi-linux-arm64-gnu': 0.51.4
+      '@ast-grep/napi-linux-arm64-musl': 0.51.4
+      '@ast-grep/napi-linux-x64-gnu': 0.51.4
+      '@ast-grep/napi-linux-x64-musl': 0.51.4
+      '@ast-grep/napi-win32-arm64-msvc': 0.51.4
+      '@ast-grep/napi-win32-ia32-msvc': 0.51.4
+      '@ast-grep/napi-win32-x64-msvc': 0.51.4
 
   '@babel/code-frame@7.29.7':
     dependencies:

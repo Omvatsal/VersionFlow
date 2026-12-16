@@ -1031,4 +1031,36 @@
   }
 }
 
+.impact-chart-body {
+  min-height: 0;
+}
+
+.impact-two-column .impact-chart-body {
+  min-height: 142px;
+}
+
+.impact-two-column .impact-group-bars, .impact-two-column .impact-depth {
+  padding-top: 4px;
+}
+
+.impact-two-column .impact-group-bars button, .impact-two-column .impact-depth > div {
+  min-height: 26px;
+}
+
+.impact-two-column .impact-group-bars button > div {
+  box-shadow: 0 0 12px color-mix(in srgb, var(--chart-orange) 24%, transparent);
+}
+
+.impact-two-column .impact-depth > div > div {
+  box-sizing: border-box;
+  background: #20242a;
+  border-radius: 3px;
+  padding: 2px 0;
+}
+
+.impact-two-column .impact-depth i {
+  box-shadow: 0 0 9px color-mix(in srgb, currentColor 28%, transparent);
+  border-radius: 2px;
+}
+
 /*# sourceMappingURL=apps_web_app_impact-intelligence_css_bad6b30c._.single.css.map*/

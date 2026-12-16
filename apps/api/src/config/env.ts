@@ -30,6 +30,7 @@ export const ApiEnvSchema = z.object({
   GITHUB_OAUTH_CALLBACK_URL: z.string().url().default('http://localhost:4000/api/v1/auth/github/callback'),
   GITHUB_APP_ID: z.string().optional(),
   GITHUB_APP_PRIVATE_KEY: z.string().optional(),
+  GITHUB_APP_PRIVATE_KEY_PATH: z.string().optional(),
   GITHUB_APP_SLUG: z.string().optional(),
   GITHUB_APP_CALLBACK_URL: z.string().url().default('http://localhost:4000/api/v1/integrations/github/callback'),
   GITHUB_APP_WEBHOOK_SECRET: z.string().optional(),

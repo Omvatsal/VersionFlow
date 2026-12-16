@@ -16,7 +16,10 @@ export class HealthService implements OnModuleDestroy {
         lazyConnect: true,
         connectTimeout: 2000,
         maxRetriesPerRequest: 1,
+        retryStrategy: () => null,
+        enableOfflineQueue: false,
       });
+      this.redisClient.on('error', () => undefined);
     }
     return this.redisClient;
   }

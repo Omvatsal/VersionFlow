@@ -1,0 +1,340 @@
+/* [project]/apps/web/app/chart-overrides.css [app-client] (css) */
+.impact-group-bars .direct {
+  background: var(--chart-orange);
+}
+
+.impact-group-bars .transitive, .impact-depth .apis {
+  background: var(--chart-violet);
+}
+
+.impact-depth .paths {
+  background: var(--chart-blue);
+}
+
+.impact-resolution-timeline i {
+  background: var(--chart-emerald);
+}
+
+.impact-graph-canvas rect.root {
+  fill: color-mix(in srgb, var(--chart-orange) 14%, #141414);
+  stroke: var(--chart-orange);
+}
+
+.impact-graph-canvas rect.direct {
+  fill: color-mix(in srgb, var(--chart-emerald) 14%, #141414);
+  stroke: var(--chart-emerald);
+}
+
+.impact-graph-canvas rect.transitive {
+  fill: color-mix(in srgb, var(--chart-violet) 10%, #141414);
+  stroke: var(--chart-violet);
+}
+
+.graph-svg-node.active rect {
+  stroke: var(--chart-emerald);
+}
+
+.graph-svg-node.draft rect {
+  stroke: var(--chart-blue);
+}
+
+.graph-svg-node.deprecated rect {
+  stroke: var(--chart-amber);
+}
+
+.graph-svg-node.sunset rect {
+  stroke: var(--chart-rose);
+}
+
+.graph-svg-edge path, .legend-line {
+  stroke: var(--chart-violet);
+  background: var(--chart-violet);
+}
+
+.graph-detail h4 em, .graph-detail-row small {
+  color: var(--chart-violet);
+}
+
+.breaking-severity.critical {
+  background: var(--chart-rose);
+}
+
+.breaking-severity.high, .breaking-severity.medium {
+  background: var(--chart-amber);
+}
+
+.breaking-severity.low {
+  background: var(--chart-emerald);
+}
+
+.chart-bars, .analytics-horizontal-bars, .analytics-vertical-bars {
+  padding-top: 8px;
+}
+
+.chart-bar-row, .analytics-horizontal-row {
+  min-height: 28px;
+}
+
+.chart-bar-row > span, .analytics-horizontal-row > span {
+  color: #b9c0ca;
+  font-size: 11px;
+}
+
+.chart-bar-row > div, .analytics-horizontal-row > div {
+  border: 1px solid #303842;
+  height: 11px;
+  box-shadow: inset 0 1px rgba(255, 255, 255, .03);
+}
+
+.chart-bar-row i, .analytics-horizontal-row i {
+  box-shadow: 0 0 14px color-mix(in srgb, currentColor 18%, transparent);
+  transition: width .25s, filter .2s;
+}
+
+.chart-bar-row:hover i, .analytics-horizontal-row:hover i {
+  filter: brightness(1.12);
+}
+
+.chart-bar-row b, .analytics-horizontal-row b, .analytics-vertical-column > b {
+  font-variant-numeric: tabular-nums;
+  color: #f2f4f7;
+}
+
+.analytics-vertical-bars {
+  border-bottom: 1px solid var(--chart-grid);
+  background: linear-gradient(to top, transparent 24%, var(--chart-grid) 25%, transparent 25%, transparent 49%, var(--chart-grid) 50%, transparent 50%, transparent 74%, var(--chart-grid) 75%, transparent 75%);
+  gap: 14px;
+  min-height: 176px;
+  padding: 10px 8px 3px;
+}
+
+.analytics-vertical-column {
+  grid-template-rows: 18px 1fr 30px;
+  height: 158px;
+}
+
+.analytics-vertical-track {
+  box-shadow: none;
+  background: none;
+  border: 0;
+}
+
+.analytics-vertical-track i {
+  box-shadow: 0 0 14px color-mix(in srgb, currentColor 32%, transparent);
+  transition: height .25s, filter .2s;
+}
+
+.analytics-vertical-bars--flat .analytics-vertical-track i {
+  box-shadow: none;
+}
+
+.analytics-vertical-column:hover .analytics-vertical-track i {
+  filter: brightness(1.12);
+}
+
+.analytics-vertical-column > span {
+  color: #aeb6c2;
+  font-size: 9px;
+}
+
+.donut-layout {
+  gap: 30px;
+  padding: 26px 24px;
+}
+
+.donut {
+  filter: drop-shadow(0 0 12px color-mix(in srgb, var(--chart-violet) 22%, transparent));
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, .047), 0 10px 24px rgba(0, 0, 0, .333);
+}
+
+.chart-legend {
+  gap: 10px;
+}
+
+.chart-legend span {
+  border-radius: 4px;
+  padding: 5px 6px;
+}
+
+.chart-legend span:hover {
+  background: rgba(255, 255, 255, .03);
+}
+
+.chart-legend span, .donut {
+  position: relative;
+}
+
+.chart-legend span:after, .donut:before {
+  content: attr(data-tooltip);
+  z-index: 5;
+  background: var(--chart-tooltip);
+  color: var(--white);
+  font: 10px var(--mono);
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  border: 1px solid #3a424d;
+  border-radius: 4px;
+  padding: 6px 8px;
+  transition: opacity .15s, transform .15s;
+  position: absolute;
+  bottom: calc(100% + 7px);
+  left: 50%;
+  transform: translate(-50%, 4px);
+}
+
+.chart-legend span:hover:after, .donut:hover:before {
+  opacity: 1;
+  transform: translate(-50%);
+}
+
+@media (max-width: 700px) {
+  .donut-layout {
+    gap: 18px;
+    padding: 20px 14px;
+  }
+
+  .analytics-vertical-bars {
+    gap: 8px;
+    padding-left: 2px;
+    padding-right: 2px;
+  }
+
+  .chart-legend span:after, .donut:before {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chart-bar-row i, .analytics-horizontal-row i, .analytics-vertical-track i, .chart-legend span:after, .donut:before {
+    transition: none;
+  }
+}
+
+.workspace-section:has(.chart-bars) {
+  box-shadow: 0 0 18px rgba(127, 168, 214, .1);
+}
+
+.workspace-section:has(.analytics-horizontal-bars) {
+  box-shadow: 0 0 18px rgba(127, 168, 214, .1);
+}
+
+.workspace-section:has(.analytics-vertical-bars) {
+  box-shadow: 0 0 18px rgba(127, 168, 214, .1);
+}
+
+.analytics-vertical-bars--flat .analytics-vertical-track i {
+  filter: none;
+}
+
+.chart-bars i, .analytics-horizontal-row i, .analytics-vertical-track i, .impact-group-bars i, .impact-depth i, .impact-time-chart i, .impact-stack i, .impact-category-chart button, .impact-resolution-timeline i, .impact-treemap button, .impact-bubble-plot button, .impact-matrix-row button {
+  filter: drop-shadow(0 0 2px color-mix(in srgb, currentColor 20%, transparent));
+}
+
+.impact-chart-card {
+  box-shadow: 0 0 12px rgba(127, 168, 214, .04);
+}
+
+.workspace-section:has(.chart-bars) {
+  box-shadow: 0 0 12px rgba(127, 168, 214, .04);
+}
+
+.workspace-section:has(.analytics-horizontal-bars) {
+  box-shadow: 0 0 12px rgba(127, 168, 214, .04);
+}
+
+.workspace-section:has(.analytics-vertical-bars) {
+  box-shadow: 0 0 12px rgba(127, 168, 214, .04);
+}
+
+.impact-graph-canvas rect {
+  filter: drop-shadow(0 0 2px color-mix(in srgb, currentColor 18%, transparent));
+}
+
+.impact-graph-canvas path {
+  filter: none;
+}
+
+.impact-graph-canvas {
+  box-shadow: inset 0 0 16px rgba(127, 168, 214, .024);
+}
+
+.analytics-vertical-bars--flat {
+  box-shadow: none;
+  filter: none;
+}
+
+.workspace-section:has(.analytics-vertical-bars--flat) {
+  box-shadow: none;
+  filter: none;
+}
+
+.impact-graph-canvas, .impact-graph-canvas * {
+  filter: none;
+  box-shadow: none;
+  text-shadow: none;
+}
+
+.impact-bubble-plot {
+  box-shadow: inset 0 0 14px rgba(127, 168, 214, .03), 0 0 8px rgba(127, 168, 214, .03);
+}
+
+.impact-bubble-plot button {
+  filter: none;
+  text-shadow: none;
+  box-shadow: 0 0 3px;
+}
+
+.impact-bubble-plot .axis-x, .impact-bubble-plot .axis-y {
+  filter: none;
+  text-shadow: none;
+}
+
+.impact-chart-card:has(.impact-bubble-plot) {
+  box-shadow: none;
+}
+
+.impact-chart-card:has(.impact-depth) {
+  box-shadow: none;
+}
+
+.impact-chart-card:has(.impact-graph-canvas) {
+  box-shadow: none;
+}
+
+.impact-chart-card:has(.impact-depth) .impact-chart-body {
+  box-shadow: none;
+}
+
+.impact-chart-card:has(.impact-graph-canvas) .impact-chart-body {
+  box-shadow: none;
+}
+
+.analytics-vertical-track i, .analytics-vertical-bars .analytics-vertical-track i {
+  filter: none;
+  box-shadow: none;
+}
+
+.workspace-section:has(.analytics-vertical-bars) {
+  box-shadow: none;
+}
+
+.impact-bubble-plot button, .impact-treemap button, .impact-matrix-row button {
+  filter: none;
+  text-shadow: none;
+}
+
+.impact-bubble-plot button {
+  box-shadow: 0 0 4px color-mix(in srgb, currentColor 24%, transparent);
+}
+
+.impact-treemap button, .impact-matrix-row button {
+  box-shadow: none;
+}
+
+.impact-treemap b, .impact-treemap span, .impact-treemap small, .impact-matrix-row strong, .impact-matrix-row button, .impact-bubble-plot button span {
+  filter: none;
+  text-shadow: none;
+}
+
+/*# sourceMappingURL=apps_web_app_chart-overrides_css_bad6b30c._.single.css.map*/

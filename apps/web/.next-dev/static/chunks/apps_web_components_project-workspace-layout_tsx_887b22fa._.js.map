@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Webprojects/VersionFlow/apps/web/components/project-workspace-layout.tsx"],"sourcesContent":["'use client';\nimport { useEffect, useState } from 'react';\nimport { apiClient } from '@/lib/api-client';\nimport { ProjectWorkspaceShell } from './project-workspace-shell';\nexport function ProjectWorkspaceLayout({ children, projectId }: { children: React.ReactNode; projectId: string }) {\n  const [projectName, setProjectName] = useState('Project');\n  useEffect(() => { void apiClient.projects.get(projectId).then((result) => { if (result.success && result.data) setProjectName(result.data.project.name); }); }, [projectId]);\n  return <ProjectWorkspaceShell projectId={projectId} projectName={projectName}>{children}</ProjectWorkspaceShell>;\n}\n"],"names":[],"mappings":";;;;;AACA;AACA;AACA;;;AAHA;;;;AAIO,SAAS,uBAAuB,KAAyE;QAAzE,EAAE,QAAQ,EAAE,SAAS,EAAoD,GAAzE;;IACrC,MAAM,CAAC,aAAa,eAAe,GAAG,IAAA,4UAAQ,EAAC;IAC/C,IAAA,6UAAS;4CAAC;YAAQ,KAAK,mJAAS,CAAC,QAAQ,CAAC,GAAG,CAAC,WAAW,IAAI;oDAAC,CAAC;oBAAa,IAAI,OAAO,OAAO,IAAI,OAAO,IAAI,EAAE,eAAe,OAAO,IAAI,CAAC,OAAO,CAAC,IAAI;gBAAG;;QAAI;2CAAG;QAAC;KAAU;IAC3K,qBAAO,gWAAC,uLAAqB;QAAC,WAAW;QAAW,aAAa;kBAAc;;;;;;AACjF;GAJgB;KAAA","debugId":null}}]
+}

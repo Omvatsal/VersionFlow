@@ -10,12 +10,14 @@
     "test": "vitest run --passWithNoTests"
   },
   "dependencies": {
+    "@ast-grep/napi": "^0.51.4",
     "@nestjs/common": "^11.0.9",
     "@nestjs/core": "^11.0.9",
     "@nestjs/platform-express": "^11.0.9",
     "@versionflow/contracts": "workspace:*",
     "@versionflow/database": "workspace:*",
     "@versionflow/shared": "workspace:*",
+    "bullmq": "^5.40.4",
     "dotenv": "^16.4.7",
     "drizzle-orm": "^0.39.1",
     "fast-xml-parser": "^5.12.0",

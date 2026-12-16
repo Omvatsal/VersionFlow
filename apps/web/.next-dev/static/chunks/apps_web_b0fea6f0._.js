@@ -20,7 +20,35 @@ class ApiClientError extends Error {
     }
 }
 class ApiClient {
+    async refreshSession() {
+        if (this.refreshPromise) return this.refreshPromise;
+        this.refreshPromise = (async ()=>{
+            const refreshToken = ("TURBOPACK compile-time truthy", 1) ? window.localStorage.getItem('versionflow_refresh_token') : "TURBOPACK unreachable";
+            try {
+                const response = await fetch("".concat(this.baseUrl, "/auth/refresh"), {
+                    method: 'POST',
+                    credentials: 'include',
+                    headers: refreshToken ? {
+                        'X-Refresh-Token': refreshToken
+                    } : undefined
+                });
+                if (!response.ok) return false;
+                const body = await response.json();
+                const tokens = 'data' in body && body.data ? body.data : body;
+                if (!tokens.accessToken || !tokens.refreshToken || "object" === 'undefined') return false;
+                window.localStorage.setItem('versionflow_access_token', tokens.accessToken);
+                window.localStorage.setItem('versionflow_refresh_token', tokens.refreshToken);
+                return true;
+            } catch (e) {
+                return false;
+            } finally{
+                this.refreshPromise = null;
+            }
+        })();
+        return this.refreshPromise;
+    }
     async request(path, options) {
+        let allowRefresh = arguments.length > 2 && arguments[2] !== void 0 ? arguments[2] : true;
         const url = "".concat(this.baseUrl).concat(path.startsWith('/') ? path : "/".concat(path));
         try {
             const response = await fetch(url, {
@@ -38,6 +66,14 @@ class ApiClient {
             const body = await response.json();
             if (!response.ok) {
                 var _apiError_error, _apiError_error1;
+                if (response.status === 401 && allowRefresh && path !== '/auth/refresh' && path !== '/auth/logout') {
+                    const refreshed = await this.refreshSession();
+                    if (refreshed) return this.request(path, options, false);
+                    if ("TURBOPACK compile-time truthy", 1) {
+                        window.localStorage.removeItem('versionflow_access_token');
+                        window.localStorage.removeItem('versionflow_refresh_token');
+                    }
+                }
                 const apiError = body;
                 const message = Array.isArray(apiError.message) ? apiError.message.join(', ') : apiError.message || (typeof apiError.error === 'string' ? apiError.error : (_apiError_error = apiError.error) === null || _apiError_error === void 0 ? void 0 : _apiError_error.message) || "Request failed with status ".concat(response.status);
                 return {
@@ -69,6 +105,7 @@ class ApiClient {
     }
     constructor(baseUrl){
         (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f40$swc$2b$helpers$40$0$2e$5$2e$15$2f$node_modules$2f40$swc$2f$helpers$2f$esm$2f$_define_property$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["_"])(this, "baseUrl", void 0);
+        (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f40$swc$2b$helpers$40$0$2e$5$2e$15$2f$node_modules$2f40$swc$2f$helpers$2f$esm$2f$_define_property$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["_"])(this, "refreshPromise", null);
         (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f40$swc$2b$helpers$40$0$2e$5$2e$15$2f$node_modules$2f40$swc$2f$helpers$2f$esm$2f$_define_property$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["_"])(this, "health", {
             getSystemHealth: async ()=>{
                 return this.request('/health');
@@ -90,8 +127,13 @@ class ApiClient {
                     body: JSON.stringify(input)
                 }),
             me: ()=>this.request('/auth/me'),
-            logout: ()=>this.request('/auth/logout', {
-                    method: 'POST'
+            logout: (accessToken)=>this.request('/auth/logout', {
+                    method: 'POST',
+                    ...accessToken ? {
+                        headers: {
+                            Authorization: "Bearer ".concat(accessToken)
+                        }
+                    } : {}
                 })
         });
         (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f40$swc$2b$helpers$40$0$2e$5$2e$15$2f$node_modules$2f40$swc$2f$helpers$2f$esm$2f$_define_property$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["_"])(this, "organizations", {
@@ -131,7 +173,12 @@ class ApiClient {
             githubRepositories: (id)=>this.request("/integrations/github/repositories/".concat(id)),
             connectGithubRepository: (projectId, repositoryId, installationId)=>this.request("/integrations/github/repositories/".concat(projectId, "/").concat(repositoryId, "/").concat(installationId), {
                     method: 'POST'
-                })
+                }),
+            scanGithubCode: (projectId)=>this.request("/integrations/github/repositories/".concat(projectId, "/scan-code"), {
+                    method: 'POST'
+                }),
+            latestGithubCodeScan: (projectId)=>this.request("/integrations/github/repositories/".concat(projectId, "/scan-code/latest")),
+            scanGithubCodeStatus: (projectId, jobId)=>this.request("/integrations/github/repositories/".concat(projectId, "/scan-code/").concat(encodeURIComponent(jobId)))
         });
         (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f40$swc$2b$helpers$40$0$2e$5$2e$15$2f$node_modules$2f40$swc$2f$helpers$2f$esm$2f$_define_property$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["_"])(this, "registry", {
             list: (projectId)=>this.request("/projects/".concat(projectId, "/apis")),

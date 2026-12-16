@@ -24,6 +24,10 @@ blob-report
 .env.test
 !.env.example
 
+# GitHub App private keys
+apps/api/github_private_key.pem
+*.pem
+
 
 # OS and IDE files
 .DS_Store

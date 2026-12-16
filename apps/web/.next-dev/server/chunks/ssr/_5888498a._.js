@@ -14,6 +14,7 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$ne
 ;
 ;
 ;
+;
 const metadata = {
     title: 'VersionFlow — Change APIs with confidence',
     description: 'A living map of your APIs, versions, dependencies, and change impact.'
@@ -26,12 +27,12 @@ function RootLayout({ children }) {
             children: children
         }, void 0, false, {
             fileName: "[project]/apps/web/app/layout.tsx",
-            lineNumber: 13,
+            lineNumber: 14,
             columnNumber: 26
         }, this)
     }, void 0, false, {
         fileName: "[project]/apps/web/app/layout.tsx",
-        lineNumber: 13,
+        lineNumber: 14,
         columnNumber: 10
     }, this);
 }
