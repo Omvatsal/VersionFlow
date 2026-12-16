@@ -13,7 +13,6 @@ export function GithubIntegration({ projectId }: { projectId: string }) {
   const [busy, setBusy] = useState(false);
   const [findings, setFindings] = useState<GithubCodeFinding[]>([]);
   const [scanMeta, setScanMeta] = useState<{ scannedFiles: number; documentationFiles: string[] }>();
-  const installUrl = `${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:4000/api/v1'}/integrations/github/install?projectId=${encodeURIComponent(projectId)}`;
   const connected = useMemo(() => items.find((item) => item.connected), [items]);
   const selected = useMemo(() => items.find((item) => item.repository.id === selectedId), [items, selectedId]);
 
@@ -44,6 +43,13 @@ export function GithubIntegration({ projectId }: { projectId: string }) {
     setBusy(false);
   }
 
+  async function installGithubApp() {
+    setBusy(true); setError('');
+    const result = await apiClient.projects.githubInstallUrl(projectId);
+    if (!result.success || !result.data?.url) { setError(result.error?.message || 'Could not start GitHub App installation.'); setBusy(false); return; }
+    window.location.assign(result.data.url);
+  }
+
   async function scanCode() {
     setBusy(true); setError(''); setMessage('');
     const result = await apiClient.projects.scanGithubCode(projectId);
@@ -54,7 +60,7 @@ export function GithubIntegration({ projectId }: { projectId: string }) {
   }
 
   return <div className="project-admin-page">
-    <div className="page-heading"><div><p className="page-kicker">Integrations</p><h1>Connect a GitHub repository</h1><p>Map one repository to this project, then discover its API routes and service dependencies.</p></div><div className="github-actions"><a className="button button-primary" href={installUrl}><Github size={15}/> Install or update GitHub App</a><button className="button button-quiet" onClick={() => void load()}><RefreshCw size={15}/> Refresh</button></div></div>
+    <div className="page-heading"><div><p className="page-kicker">Integrations</p><h1>Connect a GitHub repository</h1><p>Map one repository to this project, then discover its API routes and service dependencies.</p></div><div className="github-actions"><button className="button button-primary" disabled={busy} onClick={() => void installGithubApp()}><Github size={15}/> {busy ? 'Opening GitHub…' : 'Install or update GitHub App'}</button><button className="button button-quiet" onClick={() => void load()}><RefreshCw size={15}/> Refresh</button></div></div>
     {error && <p className="inline-feedback" role="alert">{error}</p>}
     {message && <p className="data-success" role="status">{message}</p>}
     <section className="admin-card github-connection-card">

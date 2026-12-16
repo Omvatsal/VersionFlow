@@ -9675,7 +9675,6 @@ __turbopack_context__.s([
     "GithubIntegration",
     ()=>GithubIntegration
 ]);
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$29_$40$types$2b$node$40$22$2e$20$2e$5_react$2d$dom$40$19$2e$3$2e$1_react$40$19$2e$3$2e$1_$5f$react$40$19$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$build$2f$polyfills$2f$process$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = /*#__PURE__*/ __turbopack_context__.i("[project]/node_modules/.pnpm/next@15.5.29_@types+node@22.20.5_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/next/dist/build/polyfills/process.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$29_$40$types$2b$node$40$22$2e$20$2e$5_react$2d$dom$40$19$2e$3$2e$1_react$40$19$2e$3$2e$1_$5f$react$40$19$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/.pnpm/next@15.5.29_@types+node@22.20.5_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$29_$40$types$2b$node$40$22$2e$20$2e$5_react$2d$dom$40$19$2e$3$2e$1_react$40$19$2e$3$2e$1_$5f$react$40$19$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/.pnpm/next@15.5.29_@types+node@22.20.5_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/next/dist/compiled/react/index.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$lucide$2d$react$40$0$2e$475$2e$0_react$40$19$2e$3$2e$1$2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$external$2d$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__ExternalLink$3e$__ = __turbopack_context__.i("[project]/node_modules/.pnpm/lucide-react@0.475.0_react@19.3.1/node_modules/lucide-react/dist/esm/icons/external-link.js [app-client] (ecmascript) <export default as ExternalLink>");
@@ -9699,7 +9698,6 @@ function GithubIntegration(param) {
     const [busy, setBusy] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$29_$40$types$2b$node$40$22$2e$20$2e$5_react$2d$dom$40$19$2e$3$2e$1_react$40$19$2e$3$2e$1_$5f$react$40$19$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(false);
     const [findings, setFindings] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$29_$40$types$2b$node$40$22$2e$20$2e$5_react$2d$dom$40$19$2e$3$2e$1_react$40$19$2e$3$2e$1_$5f$react$40$19$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])([]);
     const [scanMeta, setScanMeta] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$29_$40$types$2b$node$40$22$2e$20$2e$5_react$2d$dom$40$19$2e$3$2e$1_react$40$19$2e$3$2e$1_$5f$react$40$19$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])();
-    const installUrl = "".concat(("TURBOPACK compile-time value", "http://localhost:4000/api/v1") || 'http://localhost:4000/api/v1', "/integrations/github/install?projectId=").concat(encodeURIComponent(projectId));
     const connected = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$29_$40$types$2b$node$40$22$2e$20$2e$5_react$2d$dom$40$19$2e$3$2e$1_react$40$19$2e$3$2e$1_$5f$react$40$19$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMemo"])({
         "GithubIntegration.useMemo[connected]": ()=>items.find({
                 "GithubIntegration.useMemo[connected]": (item)=>item.connected
@@ -9761,6 +9759,19 @@ function GithubIntegration(param) {
         }
         setBusy(false);
     }
+    async function installGithubApp() {
+        var _result_data;
+        setBusy(true);
+        setError('');
+        const result = await __TURBOPACK__imported__module__$5b$project$5d2f$apps$2f$web$2f$lib$2f$api$2d$client$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["apiClient"].projects.githubInstallUrl(projectId);
+        if (!result.success || !((_result_data = result.data) === null || _result_data === void 0 ? void 0 : _result_data.url)) {
+            var _result_error;
+            setError(((_result_error = result.error) === null || _result_error === void 0 ? void 0 : _result_error.message) || 'Could not start GitHub App installation.');
+            setBusy(false);
+            return;
+        }
+        window.location.assign(result.data.url);
+    }
     async function scanCode() {
         setBusy(true);
         setError('');
@@ -9818,48 +9829,50 @@ function GithubIntegration(param) {
                                 children: "Integrations"
                             }, void 0, false, {
                                 fileName: "[project]/apps/web/components/github-integration.tsx",
-                                lineNumber: 57,
+                                lineNumber: 63,
                                 columnNumber: 40
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$29_$40$types$2b$node$40$22$2e$20$2e$5_react$2d$dom$40$19$2e$3$2e$1_react$40$19$2e$3$2e$1_$5f$react$40$19$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h1", {
                                 children: "Connect a GitHub repository"
                             }, void 0, false, {
                                 fileName: "[project]/apps/web/components/github-integration.tsx",
-                                lineNumber: 57,
+                                lineNumber: 63,
                                 columnNumber: 83
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$29_$40$types$2b$node$40$22$2e$20$2e$5_react$2d$dom$40$19$2e$3$2e$1_react$40$19$2e$3$2e$1_$5f$react$40$19$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                 children: "Map one repository to this project, then discover its API routes and service dependencies."
                             }, void 0, false, {
                                 fileName: "[project]/apps/web/components/github-integration.tsx",
-                                lineNumber: 57,
+                                lineNumber: 63,
                                 columnNumber: 119
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/apps/web/components/github-integration.tsx",
-                        lineNumber: 57,
+                        lineNumber: 63,
                         columnNumber: 35
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$29_$40$types$2b$node$40$22$2e$20$2e$5_react$2d$dom$40$19$2e$3$2e$1_react$40$19$2e$3$2e$1_$5f$react$40$19$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: "github-actions",
                         children: [
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$29_$40$types$2b$node$40$22$2e$20$2e$5_react$2d$dom$40$19$2e$3$2e$1_react$40$19$2e$3$2e$1_$5f$react$40$19$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$29_$40$types$2b$node$40$22$2e$20$2e$5_react$2d$dom$40$19$2e$3$2e$1_react$40$19$2e$3$2e$1_$5f$react$40$19$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                 className: "button button-primary",
-                                href: installUrl,
+                                disabled: busy,
+                                onClick: ()=>void installGithubApp(),
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$29_$40$types$2b$node$40$22$2e$20$2e$5_react$2d$dom$40$19$2e$3$2e$1_react$40$19$2e$3$2e$1_$5f$react$40$19$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$lucide$2d$react$40$0$2e$475$2e$0_react$40$19$2e$3$2e$1$2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$github$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Github$3e$__["Github"], {
                                         size: 15
                                     }, void 0, false, {
                                         fileName: "[project]/apps/web/components/github-integration.tsx",
-                                        lineNumber: 57,
-                                        columnNumber: 309
+                                        lineNumber: 63,
+                                        columnNumber: 352
                                     }, this),
-                                    " Install or update GitHub App"
+                                    " ",
+                                    busy ? 'Opening GitHub…' : 'Install or update GitHub App'
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/apps/web/components/github-integration.tsx",
-                                lineNumber: 57,
+                                lineNumber: 63,
                                 columnNumber: 254
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$29_$40$types$2b$node$40$22$2e$20$2e$5_react$2d$dom$40$19$2e$3$2e$1_react$40$19$2e$3$2e$1_$5f$react$40$19$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -9870,26 +9883,26 @@ function GithubIntegration(param) {
                                         size: 15
                                     }, void 0, false, {
                                         fileName: "[project]/apps/web/components/github-integration.tsx",
-                                        lineNumber: 57,
-                                        columnNumber: 429
+                                        lineNumber: 63,
+                                        columnNumber: 508
                                     }, this),
                                     " Refresh"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/apps/web/components/github-integration.tsx",
-                                lineNumber: 57,
-                                columnNumber: 361
+                                lineNumber: 63,
+                                columnNumber: 440
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/apps/web/components/github-integration.tsx",
-                        lineNumber: 57,
+                        lineNumber: 63,
                         columnNumber: 222
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/apps/web/components/github-integration.tsx",
-                lineNumber: 57,
+                lineNumber: 63,
                 columnNumber: 5
             }, this),
             error && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$29_$40$types$2b$node$40$22$2e$20$2e$5_react$2d$dom$40$19$2e$3$2e$1_react$40$19$2e$3$2e$1_$5f$react$40$19$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -9898,7 +9911,7 @@ function GithubIntegration(param) {
                 children: error
             }, void 0, false, {
                 fileName: "[project]/apps/web/components/github-integration.tsx",
-                lineNumber: 58,
+                lineNumber: 64,
                 columnNumber: 15
             }, this),
             message && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$29_$40$types$2b$node$40$22$2e$20$2e$5_react$2d$dom$40$19$2e$3$2e$1_react$40$19$2e$3$2e$1_$5f$react$40$19$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -9907,7 +9920,7 @@ function GithubIntegration(param) {
                 children: message
             }, void 0, false, {
                 fileName: "[project]/apps/web/components/github-integration.tsx",
-                lineNumber: 59,
+                lineNumber: 65,
                 columnNumber: 17
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$29_$40$types$2b$node$40$22$2e$20$2e$5_react$2d$dom$40$19$2e$3$2e$1_react$40$19$2e$3$2e$1_$5f$react$40$19$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -9923,20 +9936,20 @@ function GithubIntegration(param) {
                                         children: "Project source"
                                     }, void 0, false, {
                                         fileName: "[project]/apps/web/components/github-integration.tsx",
-                                        lineNumber: 61,
+                                        lineNumber: 67,
                                         columnNumber: 48
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$29_$40$types$2b$node$40$22$2e$20$2e$5_react$2d$dom$40$19$2e$3$2e$1_react$40$19$2e$3$2e$1_$5f$react$40$19$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
                                         children: connected ? 'Repository connected' : 'Choose one repository'
                                     }, void 0, false, {
                                         fileName: "[project]/apps/web/components/github-integration.tsx",
-                                        lineNumber: 61,
+                                        lineNumber: 67,
                                         columnNumber: 93
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/apps/web/components/github-integration.tsx",
-                                lineNumber: 61,
+                                lineNumber: 67,
                                 columnNumber: 43
                             }, this),
                             connected && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$29_$40$types$2b$node$40$22$2e$20$2e$5_react$2d$dom$40$19$2e$3$2e$1_react$40$19$2e$3$2e$1_$5f$react$40$19$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -9944,13 +9957,13 @@ function GithubIntegration(param) {
                                 children: "Connected"
                             }, void 0, false, {
                                 fileName: "[project]/apps/web/components/github-integration.tsx",
-                                lineNumber: 61,
+                                lineNumber: 67,
                                 columnNumber: 184
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/apps/web/components/github-integration.tsx",
-                        lineNumber: 61,
+                        lineNumber: 67,
                         columnNumber: 7
                     }, this),
                     loading ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$29_$40$types$2b$node$40$22$2e$20$2e$5_react$2d$dom$40$19$2e$3$2e$1_react$40$19$2e$3$2e$1_$5f$react$40$19$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -9958,7 +9971,7 @@ function GithubIntegration(param) {
                         children: "Loading GitHub installation access…"
                     }, void 0, false, {
                         fileName: "[project]/apps/web/components/github-integration.tsx",
-                        lineNumber: 62,
+                        lineNumber: 68,
                         columnNumber: 18
                     }, this) : connected ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$29_$40$types$2b$node$40$22$2e$20$2e$5_react$2d$dom$40$19$2e$3$2e$1_react$40$19$2e$3$2e$1_$5f$react$40$19$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: "github-connected-repo",
@@ -9969,7 +9982,7 @@ function GithubIntegration(param) {
                                         children: connected.repository.fullName
                                     }, void 0, false, {
                                         fileName: "[project]/apps/web/components/github-integration.tsx",
-                                        lineNumber: 62,
+                                        lineNumber: 68,
                                         columnNumber: 142
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$29_$40$types$2b$node$40$22$2e$20$2e$5_react$2d$dom$40$19$2e$3$2e$1_react$40$19$2e$3$2e$1_$5f$react$40$19$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("small", {
@@ -9982,13 +9995,13 @@ function GithubIntegration(param) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/apps/web/components/github-integration.tsx",
-                                        lineNumber: 62,
+                                        lineNumber: 68,
                                         columnNumber: 180
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/apps/web/components/github-integration.tsx",
-                                lineNumber: 62,
+                                lineNumber: 68,
                                 columnNumber: 137
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$29_$40$types$2b$node$40$22$2e$20$2e$5_react$2d$dom$40$19$2e$3$2e$1_react$40$19$2e$3$2e$1_$5f$react$40$19$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -10001,7 +10014,7 @@ function GithubIntegration(param) {
                                         children: busy ? 'Scanning…' : 'Scan source code'
                                     }, void 0, false, {
                                         fileName: "[project]/apps/web/components/github-integration.tsx",
-                                        lineNumber: 62,
+                                        lineNumber: 68,
                                         columnNumber: 378
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$29_$40$types$2b$node$40$22$2e$20$2e$5_react$2d$dom$40$19$2e$3$2e$1_react$40$19$2e$3$2e$1_$5f$react$40$19$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -10013,31 +10026,31 @@ function GithubIntegration(param) {
                                             size: 15
                                         }, void 0, false, {
                                             fileName: "[project]/apps/web/components/github-integration.tsx",
-                                            lineNumber: 62,
+                                            lineNumber: 68,
                                             columnNumber: 649
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/apps/web/components/github-integration.tsx",
-                                        lineNumber: 62,
+                                        lineNumber: 68,
                                         columnNumber: 518
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/apps/web/components/github-integration.tsx",
-                                lineNumber: 62,
+                                lineNumber: 68,
                                 columnNumber: 341
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/apps/web/components/github-integration.tsx",
-                        lineNumber: 62,
+                        lineNumber: 68,
                         columnNumber: 98
                     }, this) : !items.length ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$29_$40$types$2b$node$40$22$2e$20$2e$5_react$2d$dom$40$19$2e$3$2e$1_react$40$19$2e$3$2e$1_$5f$react$40$19$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                         className: "muted-copy",
                         children: "No repositories are available yet. Install the GitHub App and grant it access to the repository you want to connect."
                     }, void 0, false, {
                         fileName: "[project]/apps/web/components/github-integration.tsx",
-                        lineNumber: 62,
+                        lineNumber: 68,
                         columnNumber: 709
                     }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$29_$40$types$2b$node$40$22$2e$20$2e$5_react$2d$dom$40$19$2e$3$2e$1_react$40$19$2e$3$2e$1_$5f$react$40$19$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: "github-single-select",
@@ -10047,7 +10060,7 @@ function GithubIntegration(param) {
                                 children: "Repository to map to this project"
                             }, void 0, false, {
                                 fileName: "[project]/apps/web/components/github-integration.tsx",
-                                lineNumber: 62,
+                                lineNumber: 68,
                                 columnNumber: 896
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$29_$40$types$2b$node$40$22$2e$20$2e$5_react$2d$dom$40$19$2e$3$2e$1_react$40$19$2e$3$2e$1_$5f$react$40$19$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("select", {
@@ -10060,7 +10073,7 @@ function GithubIntegration(param) {
                                         children: "Select a repository"
                                     }, void 0, false, {
                                         fileName: "[project]/apps/web/components/github-integration.tsx",
-                                        lineNumber: 62,
+                                        lineNumber: 68,
                                         columnNumber: 1078
                                     }, this),
                                     items.map((item)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$29_$40$types$2b$node$40$22$2e$20$2e$5_react$2d$dom$40$19$2e$3$2e$1_react$40$19$2e$3$2e$1_$5f$react$40$19$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -10071,13 +10084,13 @@ function GithubIntegration(param) {
                                             ]
                                         }, "".concat(item.installation.id, "-").concat(item.repository.id), true, {
                                             fileName: "[project]/apps/web/components/github-integration.tsx",
-                                            lineNumber: 62,
+                                            lineNumber: 68,
                                             columnNumber: 1144
                                         }, this))
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/apps/web/components/github-integration.tsx",
-                                lineNumber: 62,
+                                lineNumber: 68,
                                 columnNumber: 972
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$29_$40$types$2b$node$40$22$2e$20$2e$5_react$2d$dom$40$19$2e$3$2e$1_react$40$19$2e$3$2e$1_$5f$react$40$19$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -10085,7 +10098,7 @@ function GithubIntegration(param) {
                                 children: "The project accepts one repository. Source scanning discovers routes, documentation coverage, and service dependencies."
                             }, void 0, false, {
                                 fileName: "[project]/apps/web/components/github-integration.tsx",
-                                lineNumber: 62,
+                                lineNumber: 68,
                                 columnNumber: 1326
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$29_$40$types$2b$node$40$22$2e$20$2e$5_react$2d$dom$40$19$2e$3$2e$1_react$40$19$2e$3$2e$1_$5f$react$40$19$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -10095,19 +10108,19 @@ function GithubIntegration(param) {
                                 children: busy ? 'Connecting…' : 'Connect this repository'
                             }, void 0, false, {
                                 fileName: "[project]/apps/web/components/github-integration.tsx",
-                                lineNumber: 62,
+                                lineNumber: 68,
                                 columnNumber: 1475
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/apps/web/components/github-integration.tsx",
-                        lineNumber: 62,
+                        lineNumber: 68,
                         columnNumber: 858
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/apps/web/components/github-integration.tsx",
-                lineNumber: 60,
+                lineNumber: 66,
                 columnNumber: 5
             }, this),
             connected && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$29_$40$types$2b$node$40$22$2e$20$2e$5_react$2d$dom$40$19$2e$3$2e$1_react$40$19$2e$3$2e$1_$5f$react$40$19$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -10123,14 +10136,14 @@ function GithubIntegration(param) {
                                         children: "Third-party code scanner"
                                     }, void 0, false, {
                                         fileName: "[project]/apps/web/components/github-integration.tsx",
-                                        lineNumber: 64,
+                                        lineNumber: 70,
                                         columnNumber: 109
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$29_$40$types$2b$node$40$22$2e$20$2e$5_react$2d$dom$40$19$2e$3$2e$1_react$40$19$2e$3$2e$1_$5f$react$40$19$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
                                         children: "API routes found in source"
                                     }, void 0, false, {
                                         fileName: "[project]/apps/web/components/github-integration.tsx",
-                                        lineNumber: 64,
+                                        lineNumber: 70,
                                         columnNumber: 164
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$29_$40$types$2b$node$40$22$2e$20$2e$5_react$2d$dom$40$19$2e$3$2e$1_react$40$19$2e$3$2e$1_$5f$react$40$19$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -10138,13 +10151,13 @@ function GithubIntegration(param) {
                                         children: "Heuristic route discovery for review. Findings are evidence, not automatically registered APIs."
                                     }, void 0, false, {
                                         fileName: "[project]/apps/web/components/github-integration.tsx",
-                                        lineNumber: 64,
+                                        lineNumber: 70,
                                         columnNumber: 199
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/apps/web/components/github-integration.tsx",
-                                lineNumber: 64,
+                                lineNumber: 70,
                                 columnNumber: 104
                             }, this),
                             scanMeta && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$29_$40$types$2b$node$40$22$2e$20$2e$5_react$2d$dom$40$19$2e$3$2e$1_react$40$19$2e$3$2e$1_$5f$react$40$19$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -10155,13 +10168,13 @@ function GithubIntegration(param) {
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/apps/web/components/github-integration.tsx",
-                                lineNumber: 64,
+                                lineNumber: 70,
                                 columnNumber: 343
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/apps/web/components/github-integration.tsx",
-                        lineNumber: 64,
+                        lineNumber: 70,
                         columnNumber: 68
                     }, this),
                     findings.length ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$29_$40$types$2b$node$40$22$2e$20$2e$5_react$2d$dom$40$19$2e$3$2e$1_react$40$19$2e$3$2e$1_$5f$react$40$19$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -10177,14 +10190,14 @@ function GithubIntegration(param) {
                                                         children: finding.method
                                                     }, void 0, false, {
                                                         fileName: "[project]/apps/web/components/github-integration.tsx",
-                                                        lineNumber: 64,
+                                                        lineNumber: 70,
                                                         columnNumber: 593
                                                     }, this),
                                                     finding.path
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/apps/web/components/github-integration.tsx",
-                                                lineNumber: 64,
+                                                lineNumber: 70,
                                                 columnNumber: 590
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$29_$40$types$2b$node$40$22$2e$20$2e$5_react$2d$dom$40$19$2e$3$2e$1_react$40$19$2e$3$2e$1_$5f$react$40$19$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("small", {
@@ -10197,13 +10210,13 @@ function GithubIntegration(param) {
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/apps/web/components/github-integration.tsx",
-                                                lineNumber: 64,
+                                                lineNumber: 70,
                                                 columnNumber: 714
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/apps/web/components/github-integration.tsx",
-                                        lineNumber: 64,
+                                        lineNumber: 70,
                                         columnNumber: 585
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$29_$40$types$2b$node$40$22$2e$20$2e$5_react$2d$dom$40$19$2e$3$2e$1_react$40$19$2e$3$2e$1_$5f$react$40$19$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -10211,32 +10224,32 @@ function GithubIntegration(param) {
                                         children: finding.documentationStatus.replace('-', ' ')
                                     }, void 0, false, {
                                         fileName: "[project]/apps/web/components/github-integration.tsx",
-                                        lineNumber: 64,
+                                        lineNumber: 70,
                                         columnNumber: 786
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$29_$40$types$2b$node$40$22$2e$20$2e$5_react$2d$dom$40$19$2e$3$2e$1_react$40$19$2e$3$2e$1_$5f$react$40$19$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("code", {
                                         children: finding.evidence
                                     }, void 0, false, {
                                         fileName: "[project]/apps/web/components/github-integration.tsx",
-                                        lineNumber: 64,
+                                        lineNumber: 70,
                                         columnNumber: 909
                                     }, this)
                                 ]
                             }, "".concat(finding.file, "-").concat(finding.line, "-").concat(finding.method, "-").concat(finding.path), true, {
                                 fileName: "[project]/apps/web/components/github-integration.tsx",
-                                lineNumber: 64,
+                                lineNumber: 70,
                                 columnNumber: 502
                             }, this))
                     }, void 0, false, {
                         fileName: "[project]/apps/web/components/github-integration.tsx",
-                        lineNumber: 64,
+                        lineNumber: 70,
                         columnNumber: 442
                     }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$29_$40$types$2b$node$40$22$2e$20$2e$5_react$2d$dom$40$19$2e$3$2e$1_react$40$19$2e$3$2e$1_$5f$react$40$19$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                         className: "muted-copy",
                         children: "Run the source scanner to discover route declarations and documentation coverage."
                     }, void 0, false, {
                         fileName: "[project]/apps/web/components/github-integration.tsx",
-                        lineNumber: 64,
+                        lineNumber: 70,
                         columnNumber: 961
                     }, this),
                     (scanMeta === null || scanMeta === void 0 ? void 0 : scanMeta.documentationFiles.length) ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$29_$40$types$2b$node$40$22$2e$20$2e$5_react$2d$dom$40$19$2e$3$2e$1_react$40$19$2e$3$2e$1_$5f$react$40$19$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("small", {
@@ -10247,13 +10260,13 @@ function GithubIntegration(param) {
                         ]
                     }, void 0, true, {
                         fileName: "[project]/apps/web/components/github-integration.tsx",
-                        lineNumber: 64,
+                        lineNumber: 70,
                         columnNumber: 1112
                     }, this) : null
                 ]
             }, void 0, true, {
                 fileName: "[project]/apps/web/components/github-integration.tsx",
-                lineNumber: 64,
+                lineNumber: 70,
                 columnNumber: 19
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$29_$40$types$2b$node$40$22$2e$20$2e$5_react$2d$dom$40$19$2e$3$2e$1_react$40$19$2e$3$2e$1_$5f$react$40$19$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -10264,14 +10277,14 @@ function GithubIntegration(param) {
                         children: "Repository source analysis"
                     }, void 0, false, {
                         fileName: "[project]/apps/web/components/github-integration.tsx",
-                        lineNumber: 65,
+                        lineNumber: 71,
                         columnNumber: 37
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$29_$40$types$2b$node$40$22$2e$20$2e$5_react$2d$dom$40$19$2e$3$2e$1_react$40$19$2e$3$2e$1_$5f$react$40$19$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
                         children: "How it works"
                     }, void 0, false, {
                         fileName: "[project]/apps/web/components/github-integration.tsx",
-                        lineNumber: 65,
+                        lineNumber: 71,
                         columnNumber: 94
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$29_$40$types$2b$node$40$22$2e$20$2e$5_react$2d$dom$40$19$2e$3$2e$1_react$40$19$2e$3$2e$1_$5f$react$40$19$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -10279,19 +10292,19 @@ function GithubIntegration(param) {
                         children: "VersionFlow scans the connected repository’s default branch for route declarations, documentation, outbound service calls, and dependency evidence. Re-running the scan skips unchanged results and preserves the discovered history."
                     }, void 0, false, {
                         fileName: "[project]/apps/web/components/github-integration.tsx",
-                        lineNumber: 65,
+                        lineNumber: 71,
                         columnNumber: 115
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/apps/web/components/github-integration.tsx",
-                lineNumber: 65,
+                lineNumber: 71,
                 columnNumber: 5
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/apps/web/components/github-integration.tsx",
-        lineNumber: 56,
+        lineNumber: 62,
         columnNumber: 10
     }, this);
 }

@@ -164,6 +164,7 @@ class ApiClient {
                 method: 'DELETE'
             }),
         githubRepositories: (id)=>this.request(`/integrations/github/repositories/${id}`),
+        githubInstallUrl: (projectId)=>this.request(`/integrations/github/install-url?projectId=${encodeURIComponent(projectId)}`),
         connectGithubRepository: (projectId, repositoryId, installationId)=>this.request(`/integrations/github/repositories/${projectId}/${repositoryId}/${installationId}`, {
                 method: 'POST'
             }),
